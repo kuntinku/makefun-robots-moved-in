@@ -2,7 +2,8 @@
 """The Robots Moved In: One-Line Joke Contest.
 
 Writes a single-line joke (<=240 chars) about robots quietly taking
-over everyday life to /output/entry.txt.
+over everyday life to /output/entry.txt. The joke aims at what the
+judge rewards: a fresh, relatable premise with a sharp twist.
 """
 
 import os
